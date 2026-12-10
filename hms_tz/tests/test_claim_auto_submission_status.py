@@ -49,7 +49,7 @@ def add_comment(claim, text, doctype="NHIF Patient Claim"):
 	).insert(ignore_permissions=True)
 
 
-class TestInsuranceClaimAutoSubmissionReport(FrappeTestCase):
+class TestClaimAutoSubmissionStatus(FrappeTestCase):
 	def setUp(self):
 		insert_claim("_ASR-SUCCESSFUL", docstatus=1)
 		insert_claim("_ASR-FAILED", reviewed_by="Someone Else")
